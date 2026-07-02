@@ -46,61 +46,6 @@ Python-Basics-Assignments/
 └── README.md
 ```
 
-## ▶️ How to Run
-
-### Option 1: Jupyter Notebook
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/Python-Basics-Assignments.git
-```
-
-2. Move into the project directory
-
-```bash
-cd Python-Basics-Assignments
-```
-
-3. Install Jupyter Notebook (if not installed)
-
-```bash
-pip install notebook
-```
-
-4. Launch Jupyter
-
-```bash
-jupyter notebook
-```
-
-5. Open
-
-```
-Assignments_Python_Basics_(String,List,Dictionary).ipynb
-```
-
----
-
-### Option 2: Google Colab
-
-Upload the notebook directly to Google Colab and run each cell.
-
-## 🛠 Requirements
-
-- Python 3.x
-- Jupyter Notebook
-- Google Colab (Optional)
-
-No external libraries are required.
-
-## 🎓 Who is this for?
-
-- Beginners learning Python
-- B.Tech/BCA/B.Sc Students
-- Coding Interview Preparation
-- College Assignments
-- Python Practice
 
 ## 💡 Skills Practiced
 
@@ -110,33 +55,11 @@ No external libraries are required.
 - Coding Best Practices
 - Data Structures Basics
 
-## 🤝 Contributions
 
-Contributions are welcome!
-
-If you'd like to improve the solutions or add more exercises:
-
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Open a Pull Request
-
-## ⭐ Support
-
-If you found this repository helpful, consider giving it a ⭐ on GitHub.
-
-It helps others discover the project!
-
----
 
 ## 👨‍💻 Author
 
 **Vikram**
-
-B.Tech – Information Technology
-
 Learning Python • Data Structures • Problem Solving
 
 ---
-
-**Happy Coding! 🚀**
